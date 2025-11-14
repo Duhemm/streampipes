@@ -43,7 +43,7 @@ jobs:
           cache-dependency-path: ui/package-lock.json
 
       - name: Setup Develocity for npm
-        uses: Duhemm/develocity-actions/setup-npm@e7b2430932d3ebd7aa5a2cd572a7df3bc860bc3b
+        uses: Duhemm/develocity-actions/setup-npm@a3adfde48f7f9fb84924df8a6e486594e4fdf8a0
         with:
           develocity-url: https://dv-helm-standalone-unstable-main.grdev.net
           develocity-access-key: ${{ secrets.DEVELOCITY_ACCESS_KEY }}
